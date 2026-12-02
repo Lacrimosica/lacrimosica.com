@@ -7,10 +7,10 @@ A small, static personal website for Mômô Goudarzi.
 Run a local static server (the script is an ES module, so opening `index.html` from disk does not work):
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8003
 ```
 
-Then visit `http://localhost:8000`.
+Then visit `http://localhost:8003`.
 
 ## Deploy
 
