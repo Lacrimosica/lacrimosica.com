@@ -5,6 +5,9 @@
   // Which files get uploaded is controlled by .assetsignore (an allowlist).
   "assets": { "directory": "." },
   "workers_dev": false,
+  // Lets Cloudflare build a preview for each pull request branch. It has to be
+  // here even when empty, or every branch build fails.
+  "previews": {},
   "routes": [
     { "pattern": "lacrimosica.com", "custom_domain": true },
     { "pattern": "www.lacrimosica.com", "custom_domain": true }
